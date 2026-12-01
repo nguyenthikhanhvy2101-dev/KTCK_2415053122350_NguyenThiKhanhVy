@@ -3,7 +3,9 @@ plugins {
 }
 
 android {
-
+buildFeatures{
+    viewBinding=true
+}
     namespace = "com.example.a2415053122350_nguyenthikhanhvy"
     compileSdk {
         version = release(37)
@@ -33,6 +35,7 @@ android {
 }
 
 dependencies {
+    implementation("androidx.recyclerview:recyclerview:1.3.2")
     implementation(libs.androidx.activity.ktx)
     implementation(libs.androidx.appcompat)
     implementation(libs.androidx.constraintlayout)
